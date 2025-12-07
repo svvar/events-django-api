@@ -1,0 +1,11 @@
+version: '1.0'
+
+services:
+  django_app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - sqlite_data:/app/db
+volumes:
+    sqlite_data:
